@@ -1,0 +1,76 @@
+{
+  "monday": [
+    {
+      "start_time": "09:00",
+      "end_time": "11:29",
+      "course": "MEE 333",
+      "location": "Location not specified"
+    }
+  ],
+  "tuesday": [
+    {
+      "start_time": "08:00",
+      "end_time": "09:15",
+      "course": "ELE 401",
+      "location": "Gezairi Bui... 404"
+    },
+    {
+      "start_time": "09:30",
+      "end_time": "10:45",
+      "course": "COE 211",
+      "location": "Zakhem Hall 0402"
+    },
+    {
+      "start_time": "12:30",
+      "end_time": "13:45",
+      "course": "COE 212",
+      "location": "Zakhem Hall 0402"
+    },
+    {
+      "start_time": "11:00",
+      "end_time": "12:15",
+      "course": "MCE 553",
+      "location": "Zakhem Hall 0403"
+    }
+  ],
+  "wednesday": [
+    {
+      "start_time": "11:00",
+      "end_time": "13:50",
+      "course": "COE 322",
+      "location": "Location not specified"
+    }
+  ],
+  "thursday": [
+    {
+      "start_time": "14:00",
+      "end_time": "16:50",
+      "course": "ELE 402",
+      "location": "Location not specified"
+    },
+    {
+      "start_time": "08:00",
+      "end_time": "09:15",
+      "course": "ELE 401",
+      "location": "Gezairi Bui... 404"
+    },
+    {
+      "start_time": "09:30",
+      "end_time": "10:45",
+      "course": "COE 211",
+      "location": "Zakhem Hall 0402"
+    },
+    {
+      "start_time": "12:30",
+      "end_time": "13:45",
+      "course": "COE 212",
+      "location": "Zakhem Hall 0402"
+    },
+    {
+      "start_time": "11:00",
+      "end_time": "12:15",
+      "course": "MCE 553",
+      "location": "Zakhem Hall 0403"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# LangGraph and LangChain - compatible versions
+langgraph==0.2.45
+langchain-core==0.3.17
+langchain-google-genai==2.0.5
+langchain-community==0.3.7
+langchain-text-splitters==0.3.2
+
+# Vector Store
+chromadb==0.5.23
+
+# Google AI - Use compatible version with langchain-google-genai
+google-generativeai==0.8.3
+google-ai-generativelanguage==0.6.10
+
+# Document Processing
+pypdf==5.1.0
+pymupdf==1.24.13
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.10.3
+
+# UI
+streamlit==1.40.1
+streamlit-geolocation==0.0.10
+
+# Testing
+pytest==8.3.4
